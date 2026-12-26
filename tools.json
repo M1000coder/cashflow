@@ -1,0 +1,194 @@
+[
+ {
+  "name": "Runway months",
+  "unit": "months",
+  "fields": [
+   {
+    "label": "Cash (\u20ac)",
+    "default": 42000.0
+   },
+   {
+    "label": "Monthly burn (\u20ac)",
+    "default": 6500.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Break-even sales",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Fixed costs (\u20ac)",
+    "default": 8900.0
+   },
+   {
+    "label": "Margin (%)",
+    "default": 55.0
+   }
+  ],
+  "expr": "a/(b/100)"
+ },
+ {
+  "name": "Days sales outstanding",
+  "unit": "days",
+  "fields": [
+   {
+    "label": "Receivables (\u20ac)",
+    "default": 28500.0
+   },
+   {
+    "label": "Monthly sales (\u20ac)",
+    "default": 34000.0
+   }
+  ],
+  "expr": "a/b*30"
+ },
+ {
+  "name": "Late payment cost",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Invoice (\u20ac)",
+    "default": 4800.0
+   },
+   {
+    "label": "Annual rate (%)",
+    "default": 8.0
+   },
+   {
+    "label": "Days late",
+    "default": 35.0
+   }
+  ],
+  "expr": "a*b/100*c/365"
+ },
+ {
+  "name": "Gross margin",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 34000.0
+   },
+   {
+    "label": "Direct costs (\u20ac)",
+    "default": 15300.0
+   }
+  ],
+  "expr": "(a-b)/a*100"
+ },
+ {
+  "name": "Net margin",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Net profit (\u20ac)",
+    "default": 4100.0
+   },
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 34000.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Emergency buffer target",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Monthly costs (\u20ac)",
+    "default": 12400.0
+   },
+   {
+    "label": "Months cover",
+    "default": 3.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "VAT to set aside",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Sales incl VAT (\u20ac)",
+    "default": 40800.0
+   },
+   {
+    "label": "VAT rate (%)",
+    "default": 20.0
+   }
+  ],
+  "expr": "a-a/(1+b/100)"
+ },
+ {
+  "name": "Price rise effect",
+  "unit": "\u20ac/month extra",
+  "fields": [
+   {
+    "label": "Monthly sales (\u20ac)",
+    "default": 34000.0
+   },
+   {
+    "label": "Price rise (%)",
+    "default": 4.0
+   },
+   {
+    "label": "Volume change (%)",
+    "default": -1.0
+   }
+  ],
+  "expr": "a*((1+b/100)*(1+c/100)-1)"
+ },
+ {
+  "name": "Loan monthly payment",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Loan (\u20ac)",
+    "default": 30000.0
+   },
+   {
+    "label": "Annual rate (%)",
+    "default": 5.5
+   },
+   {
+    "label": "Years",
+    "default": 5.0
+   }
+  ],
+  "expr": "a*(b/100/12)/(1-(1+b/100/12)**(-c*12))"
+ },
+ {
+  "name": "Working capital",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Current assets (\u20ac)",
+    "default": 52000.0
+   },
+   {
+    "label": "Current debts (\u20ac)",
+    "default": 31000.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Burn multiple",
+  "unit": "burn per growth",
+  "fields": [
+   {
+    "label": "Net burn (\u20ac)",
+    "default": 6500.0
+   },
+   {
+    "label": "Net new revenue (\u20ac)",
+    "default": 5200.0
+   }
+  ],
+  "expr": "a/b"
+ }
+]
