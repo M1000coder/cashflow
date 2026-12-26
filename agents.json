@@ -1,0 +1,26 @@
+{
+  "name": "cashflow",
+  "tagline": "Cashflow for small business \u2014 local-first, offline automation and AI agents for planning, tracking, reminders and follow-up, with humans in charge.",
+  "topics": [
+    "cashflow",
+    "business",
+    "automation",
+    "ai-agents",
+    "local-first",
+    "offline"
+  ],
+  "agents": [
+    {
+      "name": "cashflow-planner",
+      "role": "Plan the day, week and priorities"
+    },
+    {
+      "name": "cashflow-tracker",
+      "role": "Track status, stock, money and deadlines"
+    },
+    {
+      "name": "cashflow-follow-up",
+      "role": "Draft reminders and follow-up messages for human approval"
+    }
+  ]
+}
